@@ -1,7 +1,7 @@
 
 ![0whynaru](./header.svg)
 
-# 0whynaru
+# HI! Welcome to my Profiles
 
 **Cybersecurity Enthusiast | Aspiring Ethical Hacker**
 
