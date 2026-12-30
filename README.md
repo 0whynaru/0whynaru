@@ -23,11 +23,11 @@ I believe the best way to learn technology is by understanding, experimenting, a
 
 ## Interests
 
-- 🔐 **Cybersecurity** — Web Security, XSS, and Pentesting.
-- 🌐 **Networking** — Network Administration and Linux Server Hardening.
-- 🏴 **CTF** — Cryptography and Problem Solving.
-- 💻 **Programming** — Python and Lua Scripting.
-- 🎮 **Game Development** — Roblox Development.
+- 🔐 **Cybersecurity** > Web Security, XSS, and Pentesting.
+- 🌐 **Networking** > Network Administration and Linux Server Hardening.
+- 🏴 **CTF** > Cryptography and Problem Solving.
+- 💻 **Programming** > Python and Lua Scripting.
+- 🎮 **Game Development** > Roblox Development.
 
 ## Tech Stack
 
